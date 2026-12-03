@@ -1,0 +1,50 @@
+{
+  "agent": "openrouter:openai/gpt-4o-mini(temp=0.8)",
+  "config": {
+    "num_tasks": 20,
+    "k_rollouts_per_task": 4,
+    "base_seed": 100
+  },
+  "totals": {
+    "rollouts_generated": 80,
+    "rollouts_passed": 55,
+    "rollouts_failed": 25,
+    "overall_pass_rate": 0.6875
+  },
+  "task_signal_breakdown": {
+    "total_tasks": 20,
+    "tasks_with_at_least_one_pass_sft": 16,
+    "tasks_with_both_pass_and_fail_dpo": 4,
+    "tasks_all_pass_zero_signal": 12,
+    "tasks_all_fail_zero_signal": 4
+  },
+  "dataset_sizes": {
+    "sft_trajectories_kept": 55,
+    "dpo_preference_pairs": 7,
+    "rejected_samples_logged": 25
+  },
+  "pass_rate_by_difficulty": {
+    "easy": {
+      "total": 28,
+      "passed": 28,
+      "failed": 0,
+      "pass_rate": 1.0
+    },
+    "medium": {
+      "total": 28,
+      "passed": 22,
+      "failed": 6,
+      "pass_rate": 0.7857
+    },
+    "hard": {
+      "total": 24,
+      "passed": 5,
+      "failed": 19,
+      "pass_rate": 0.2083
+    }
+  },
+  "failure_reason_counts": {
+    "NO_SUBMISSION": 16,
+    "RESULT_MISMATCH": 9
+  }
+}
